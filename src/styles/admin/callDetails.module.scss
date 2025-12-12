@@ -1,0 +1,264 @@
+.callDatails {
+  background-color: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.userContainer {
+  display: flex;
+  justify-content: space-between;
+}
+
+.userContainer .callUser {
+  width: 400%;
+}
+
+.callUser {
+  display: flex;
+  align-items: center;
+}
+
+.callUser img {
+  width: 34px;
+  height: 34px;
+  border-radius: 100%;
+  margin-right: 5px;
+  object-fit: cover;
+}
+
+.callUser p,
+.callUser h6 {
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: calc(100vw - 180px - 25px);
+
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #807a7a;
+}
+
+.callUser p {
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.callUser .userNotHasImage {
+  background-color: #038484;
+  padding: 2px;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  margin-right: 5px;
+
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 18;
+  font-weight: 400;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.title {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #807a7a;
+  margin: 0;
+  margin-top: 8px;
+}
+
+.description {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #807a7a;
+  margin: 0;
+  margin-top: 5px;
+}
+
+.address {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #807a7a;
+  margin: 0;
+  margin-top: 5px;
+}
+
+/* Commentários */
+.callCommentContainer{
+  width: 100%;
+}
+
+.messages {
+  margin-top: 20px;
+}
+
+.callComment {
+  margin-bottom: 20px;
+  margin-left: 20px;
+}
+
+.callUserComment {
+  display: flex;
+  align-items: center;
+}
+
+.callUserComment p,
+.callUserComment h6 {
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: calc(100vw - 180px - 25px);
+
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #807a7a;
+}
+
+.callUserComment p {
+  font-size: 10px !important;
+  font-weight: 350 !important;
+}
+
+.callUserComment .userNotHasImageComment {
+  background-color: #038484;
+  padding: 2px;
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  margin-right: 5px;
+
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.callComment p {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #807a7a;
+}
+
+.inputContainer {
+  display: flex;
+  align-items: center;
+  border: 1px #e4dfdf solid;
+  background-color: white;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 12px;
+  color: #a6a2a2;
+
+  margin: 0;
+}
+
+.inputContainer:focus-within {
+  border: 1px #038484 solid;
+  color: #038484;
+}
+
+.inputContainer input {
+  width: calc(100% - 35px);
+  border: none;
+  padding: 0;
+  margin: 0;
+  margin-left: 10px;
+  font-size: 14px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 400;
+  color: #a6a2a2;
+}
+
+.inputContainer input:focus {
+  outline: none;
+  color: #038484;
+}
+
+.inputContainer input:focus::placeholder {
+  color: #038484;
+}
+
+.inputContainer svg {
+  width: 20px;
+  height: 20px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.notHasComment{
+  width: 100%;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.notHasComment p{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #807a7a;
+}
+
+.buttonWeb{
+  display: none !important;
+}
+
+@media screen and (min-width: 600px) {
+  .callDatails {
+    //retira da altura o navBar, da largura o sideBar, margin e padding
+    min-height: calc(100vh - 125px - 40px - 40px);
+    width: calc(100% - 150px - 40px - 40px);
+    margin-left: 150px + 20px;
+  }
+  .title {
+    max-width: calc(100vw - 180px);
+  }
+  .description {
+    max-width: calc(100vw - 180px);
+  }
+
+  
+
+  .inputContainer {
+    margin: 0 20px;
+    margin-top: 10px;
+    width: calc(100% - 50px) !important;
+  }
+
+  .notHasComment{
+    height: 100%;
+  }
+
+  .buttonWeb{
+    display: flex !important;
+  }
+}
+
+@media screen and (min-width: 800px) {
+  .slideAndMessages {
+    display: flex;
+  }
+  .messages {
+    height: 250px;
+    margin-top: 20px;
+    overflow: auto;
+  }
+
+  .notHasComment{
+    width: calc(100vw - calc(100vw - 700px) - 250px);
+  }
+}

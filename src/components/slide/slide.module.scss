@@ -1,0 +1,91 @@
+.slideContainer{
+    margin: 20px 0;
+    position: relative;
+}
+
+.image img{
+    height: 200px;
+    width: 100%;
+    object-fit: contain;
+    border-radius: 8px;
+
+    border: 1px #c8c2c2 solid;
+    background-color: #E4DFDF;
+}
+
+.sets{
+    position: absolute;
+    top: 50%;
+    width: calc(100% - 40px);
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.sets svg{
+    width: 20px;
+    height: 20px;
+    color: white;
+    filter: drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.5));
+    cursor: pointer;
+}
+
+.navigation{
+    width: calc(100% - 40px);
+    padding: 0 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: absolute;
+    bottom: 20px;
+    color: white;
+}
+
+.navigation svg{
+    height: 10px;
+    width: 10px;
+    margin: 0 2px;
+    cursor: pointer;
+}
+
+.navigation .navigationActive{
+    height: 12px;
+    width: 12px;
+    cursor: initial;
+}
+
+@media screen and (min-width: 800px) {
+    .image img{
+        height: 300px;
+        width: calc(100vw - 700px);
+        object-fit: contain;
+        border-radius: 8px;
+    
+        border: 1px #c8c2c2 solid;
+        background-color: #E4DFDF;
+    }
+    
+    .sets{
+        position: absolute;
+        top: 50%;
+        width: calc(100vw - 700px - 40px);
+        display: flex;
+        justify-content: space-between;
+        padding: 0 20px;
+    }
+
+    .navigation{
+        width: calc(100vw - 700px - 40px);
+        padding: 0 20px;
+    
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    
+        position: absolute;
+        bottom: 20px;
+        color: white;
+    }
+}

@@ -1,0 +1,39 @@
+.arrowBack {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.arrowActions{
+  margin-right: 30px;
+}
+
+.arrowBack .arrowHeader{
+  display: flex;
+  align-items: center;
+}
+
+.arrowBack .arrowIcon {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  color: #3C3B4F;
+
+  margin-left: 30px;
+}
+
+.arrowBack p {
+  color: #272525;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  margin-left: 10px;
+}
+
+@media screen and (min-width: 600px) {
+  .arrowBack {
+    display: none;
+  }
+}

@@ -1,0 +1,72 @@
+.signUpBody{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0 12px;
+}
+
+.signUpContainer{
+    background-color: transparent;
+    padding: 30px 20px;
+    width: 80%;
+    height: min-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 16px;
+    z-index: 1;
+}
+
+.signUpContainer .signUpImage{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.signUpContainer .signUpToggle{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 5px;
+}
+
+.signUpContainer .signUpToggle a{
+    text-decoration: none;
+    color: #747688;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.hasCount{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #979797;
+    text-align: center;
+}
+
+.hasCount a{
+    color: #038484;
+    text-decoration: none;
+}
+
+@media screen and (min-width: 600px) {
+    .signUpBody{
+        min-height: 100vh;
+    }
+
+    .signUpContainer{
+        background-color: white;
+        width: 400px;
+        padding: 30px 40px;
+        margin: 20px 0;
+        box-shadow: none;
+    }
+
+    .signUpBody .mobileElipses{
+        display: none;
+    }
+}

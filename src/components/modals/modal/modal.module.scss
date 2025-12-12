@@ -1,0 +1,93 @@
+.modalContainer{
+    background-color: rgba(0, 0, 0, 0.6);
+    min-width: 100vw;
+    height: 100vh;
+    z-index: 1000000;
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: auto;
+}
+
+.modal{
+    margin: 40px 0;
+    background-color: white;
+    width: 80vw;
+    min-height: 200px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.modalHead{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.modalHead svg{
+    width: 20px;
+    height: 20px;
+    color: #807A7A;
+    background-color: #F5F5F5;
+    padding: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.modalHead p,
+.modalHead h6{
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #807A7A;
+}
+
+.modalHead h6{
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.modalHead p{
+    font-size: 10px;
+    font-weight: 350;
+}
+
+.modalButtons{
+    margin-top: 20px;
+}
+
+.modalButtons button{
+    width: 100%;
+    border: none;
+    background-color: gray;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+
+    outline-color: #038484;
+}
+
+.modal .button1{
+    background-color: #038484;
+    color: white;
+}
+
+.modal .button2{
+    background-color: white;
+    color: #038484;
+}
+
+@media screen and (min-width: 600px) {
+    .modal{
+        width: 400px;
+        min-height: 200px;
+        margin-top: 120px;
+    }
+}

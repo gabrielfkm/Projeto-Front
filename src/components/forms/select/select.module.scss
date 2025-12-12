@@ -1,0 +1,103 @@
+.select{
+  width: 100%;
+}
+
+.selectContainer {
+  position: relative;
+  width: 100%;
+}
+
+.selectButton {
+  align-items: center;
+  border: 1px #e4dfdf solid;
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 12px;
+  font-size: 14px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 400;
+  color: #7a7a7a;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+  z-index: 5;
+}
+
+.selectButtonDisable{
+  opacity: 0.6;
+  cursor: initial;
+}
+
+.selectOptions {
+  border: 1px #e4dfdf solid;
+  background-color: white;
+  border-radius: 8px;
+  margin-top: 5px;
+  color: #a6a2a2;
+  position: absolute;
+  width: calc(100% - 1px);
+  max-height: 200px;
+  overflow: auto;
+  box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.1);
+  z-index: 6;
+}
+
+.selectClosed {
+  display: none;
+}
+
+.selectOption {
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.selectOption:hover {
+  background-color: #038484;
+  color: white;
+}
+
+.disable {
+  cursor: auto;
+  color: #a6a2a2a7;
+}
+
+.disable:hover {
+  background-color: white;
+  color: #a6a2a2a7;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+.optionEnd {
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+
+.selectInvalid .selectButton{
+  color: red;
+  border-color: red;
+}
+
+.invalidSelect{
+  margin: 0;
+  margin-top: 10px;
+  margin-left: 5px;
+  padding: 0;
+  color: red;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 12px;
+}
+
+.selectContainer svg{
+  height: 16px !important;
+  width: 16px !important;
+}
+
+@media screen and (max-width: 600px) {
+  .selectContainer svg{
+    height: 20px;
+    width: 20px;
+  }
+}

@@ -1,0 +1,59 @@
+.sideBarContainer {
+  display: none;
+}
+
+.sideBarContainer svg{
+  height: 20px;
+  width: 20px;
+}
+
+@media screen and (min-width: 600px) {
+  .sideBarContainer {
+    display: block;
+    background-color: white;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    height: 100%;
+    width: 150px;
+    padding-top: 100px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .sideBarContainer a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #807a7a;
+    background-color: transparent;
+    margin-top: 10px;
+    padding: 0 15px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    outline-color: #807a7a;
+  }
+
+  .sideBarContainer a p {
+    margin-left: 10px;
+  }
+
+  .sideBarContainer a:hover{
+    color: #038484;
+  }
+
+  .sideBarContainer .active:hover{
+    color: white;
+  }
+
+  .sideBarContainer .active {
+    color: white;
+    background-color: #038484;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.15);
+  }
+}

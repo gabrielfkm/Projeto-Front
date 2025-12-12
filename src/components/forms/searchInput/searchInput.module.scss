@@ -1,0 +1,84 @@
+.inputContainer{
+    display: flex;
+    align-items: center;
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 12px;
+}
+
+.inputContainer:focus-within{
+    color: #038484;
+}
+
+.inputContainer:focus-within .iconActive{
+    color: #038484;
+}
+
+.inputContainer input{
+    min-width: calc(100vw - 190px);
+    border: none;
+    padding: 0;
+    margin: 0;
+    margin-left: 10px;
+    font-size: 14px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 400;
+    color: #A6A2A2;
+}
+
+.pageCompleted input{
+    min-width: calc(100vw - 300px);
+}
+
+.pageHomeNew input{
+    min-width: calc(100vw - 100px);
+}
+
+.inputContainer input:focus{
+    outline: none;
+    color: #038484;
+}
+
+.inputContainer input:focus::placeholder{
+    color: #038484;
+}
+
+.inputContainer .iconActive{
+    color: #A6A2A2;
+}
+
+.inputContainer svg{
+    height: 20px;
+    width: 20px;
+}
+
+@media screen and (min-width: 600px) {
+    .inputContainer input{
+        min-width: calc(100vw - 340px);
+    }
+
+    .pageCompleted input{
+        min-width: calc(100vw - 500px);
+    }
+
+    .pageHomeNew input{
+        min-width: calc(100vw - 267px);
+    }
+
+}
+
+@media screen and (min-width: 800px) {
+    .inputContainer input{
+        min-width: calc(100vw - 670px);
+    }
+
+    .pageCompleted input{
+        min-width: calc(100vw - 500px);
+    }
+
+    .pageHomeNew input{
+        min-width: calc(100vw - 585px);
+    }
+
+}

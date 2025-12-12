@@ -1,0 +1,38 @@
+.profileContainer {
+  background-color: transparent;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.buttonAddUser{
+    background-color: transparent;
+    color: #038484;
+    border: none;
+    padding: 5px;
+}
+
+.buttonDeleteCount{
+    background-color: transparent;
+    color: #F00101;
+    border: none;
+    padding: 5px;
+}
+
+@media screen and (min-width: 600px) {
+  .profileContainer {
+    background-color: white;
+    //retira da altura o navBar, da largura o sideBar, margin e padding
+    min-height: calc(100vh - 125px - 40px - 40px);
+    width: calc(100% - 150px - 40px - 40px);
+    margin-left: 150px + 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .form{
+    width: 400px;
+  }
+}

@@ -1,0 +1,66 @@
+.alertContainer {
+  position: fixed;
+  width: 100%;
+  left: 0;
+  bottom: 40px;
+  display: flex;
+  justify-content: center;
+  z-index: 9998;
+}
+
+.alertContainer .alert {
+  width: 80%;
+  min-width: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-radius: 50px;
+  background-color: gray;
+}
+
+.alertContainer .alertSuccess{
+    background-color: #038484;
+}
+
+.alertContainer .alertWarning{
+    background-color: #e4c202;
+}
+
+.alertContainer .alertError{
+    background-color: #FF0000;
+}
+
+.alertContainer .alert p {
+  margin: 0;
+  color: white;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.alertContainer .alert .buttonClose {
+  border: 1px white solid;
+  color: white;
+  padding: 5px;
+  border-radius: 100%;
+  width: 15px;
+  height: 15px;
+  cursor: pointer;
+}
+
+.alertClosed {
+  display: none;
+}
+
+@media screen and (min-width: 600px) {
+  .alertContainer .alert {
+    width: max-content;
+    min-width: 440px;
+  }
+
+  .alertContainer .alertLeft{
+    margin-left: 150px;
+  }
+
+}

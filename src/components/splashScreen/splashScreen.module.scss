@@ -1,0 +1,21 @@
+.splashScreenContainer{
+    background-color: #038484;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.splashScreenContainer svg{
+    margin-bottom: 10px;
+}
+
+.splashScreenContainer svg path,
+.splashScreenContainer svg circle{
+    fill: white;
+}
+
+.splashScreenContainer .splashScreenIcon{
+    color: white;
+}

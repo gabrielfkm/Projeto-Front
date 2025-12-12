@@ -1,0 +1,28 @@
+.button{
+    background-color: #038484;
+    color: white;
+    padding: 13px;
+    width: 100%;
+    border: 2px #038484 solid;
+    border-radius: 8px;
+    margin-top: 12px;
+    font-size: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.buttonHover{
+    background-color: transparent;
+    color: #038484;
+    cursor: pointer;
+}
+
+.button svg{
+    width: 20px !important;
+    height: 20px !important;
+    margin-right: 5px;
+}

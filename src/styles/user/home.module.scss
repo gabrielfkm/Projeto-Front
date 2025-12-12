@@ -1,0 +1,72 @@
+.listCall {
+  margin: 20px;
+  width: calc(100% - 40px);
+  margin-bottom: 100px;
+}
+.listCallsMinHeight{
+  min-height: calc(100vh - 270px);
+}
+
+.noHasCall {
+  width: 100%;
+  //retira da altura o navBar e o bottomBar
+  min-height: calc(100vh - 100px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #8b8b8b;
+  font-size: 14px;
+  font-weight: 400;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.noHasCall svg {
+  height: 80px;
+  width: 80px;
+}
+.noHasbutton{
+  width: calc(100vw - 40px);
+  padding: 0 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.filterNoHasResult{
+  width: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #807A7A;
+  
+  text-align: center;
+  margin-top: 100px;
+}
+
+@media screen and (min-width: 600px) {
+  .listCallsMinHeight{
+    min-height: calc(100vh - 300px);
+  }
+
+  .noHasCall {
+    //retira da altura o navBar
+    min-height: calc(100vh - 125px);
+    //retira da largura o sideBar
+    width: calc(100%);
+  }
+  .noHasbutton {
+    width: 300px;
+    padding: 0;
+  }
+
+  .listCall {
+    margin: 0;
+    padding: 20px;
+    padding-top: 0px;
+    //retira da largura o sideBar
+    width: calc(100% - 150px - 40px);
+    margin-left: 150px;
+  }
+}

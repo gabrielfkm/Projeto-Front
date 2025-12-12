@@ -1,0 +1,89 @@
+.loginBody {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 0 12px;
+}
+
+.loginBody .mobileElipses {
+  width: 150vw;
+  height: 50vh;
+  background-color: #038484;
+  border-bottom-left-radius: 100%;
+  border-bottom-right-radius: 100%;
+  position: fixed;
+  z-index: 0;
+  top: 0;
+}
+
+.loginContainer {
+  background-color: white;
+  padding: 30px 20px;
+  width: 80%;
+  height: min-content;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 16px;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  z-index: 1;
+}
+
+.loginContainer .loginImage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.loginContainer .loginToggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 5px;
+}
+
+.loginContainer .loginToggle a {
+  text-decoration: none;
+  color: #747688;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+}
+
+@media screen and (max-width: 360px) {
+  .loginContainer .loginToggle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 5px;
+  }
+}
+
+.hasCount {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #979797;
+  text-align: center;
+}
+
+.hasCount a {
+  color: #038484;
+  text-decoration: none;
+}
+
+@media screen and (min-width: 600px) {
+  .loginContainer {
+    width: 400px;
+    padding: 30px 40px;
+    box-shadow: none;
+  }
+
+  .loginBody .mobileElipses {
+    display: none;
+  }
+}

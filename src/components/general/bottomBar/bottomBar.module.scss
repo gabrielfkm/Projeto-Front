@@ -1,0 +1,49 @@
+.bottomBarContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: white;
+  position: fixed;
+  z-index: 1000;
+  bottom: 0;
+  height: 100px;
+  width: 100%;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.1);
+  border-top-right-radius: 20px;
+  border-top-left-radius: 20px;
+}
+
+.bottomBarContainer svg{
+  height: 20px;
+  width: 20px;
+}
+
+.bottomBarContainer a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: #807a7a;
+  background-color: transparent;
+  margin: 0;
+  width: max-content;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.bottomBarContainer a p {
+  margin: 0;
+  margin-top: 10px;
+}
+
+.bottomBarContainer .active {
+  color: #038484;
+}
+
+@media screen and (min-width: 600px) {
+  .bottomBarContainer {
+    display: none;
+  }
+}

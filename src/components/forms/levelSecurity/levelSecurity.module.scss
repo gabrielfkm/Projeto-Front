@@ -1,0 +1,61 @@
+.levelSecurityContainer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.levelSecurityTitle{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    color: #747688;
+}
+
+.levelSecurityContainer div{
+    height: 10px;
+    width: 24%;
+    background-color: #A6A2A2;
+    border-radius: 8px;
+}
+
+.levelSecurityL1{
+    .levelSecurityItem1{
+        background-color: red;
+    }
+}
+
+.levelSecurityL2{
+    .levelSecurityItem1{
+        background-color: yellow;
+    }
+    .levelSecurityItem2{
+        background-color: yellow;
+    }
+}
+
+.levelSecurityL3{
+    .levelSecurityItem1{
+        background-color: blue;
+    }
+    .levelSecurityItem2{
+        background-color: blue;
+    }
+    .levelSecurityItem3{
+        background-color: blue;
+    }
+}
+
+.levelSecurityL4{
+    .levelSecurityItem1{
+        background-color: green;
+    }
+    .levelSecurityItem2{
+        background-color: green;
+    }
+    .levelSecurityItem3{
+        background-color: green;
+    }
+    .levelSecurityItem4{
+        background-color: green;
+    }
+}

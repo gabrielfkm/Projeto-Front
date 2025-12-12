@@ -1,0 +1,31 @@
+.container {
+  background-color: #038484;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.container p {
+  color: white;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.container button {
+  cursor: pointer;
+  border: none;
+  background-color: white;
+  border-radius: 8px;
+
+  color: #038484;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 5px 10px;
+}

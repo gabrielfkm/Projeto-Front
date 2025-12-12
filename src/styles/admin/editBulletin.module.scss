@@ -1,0 +1,109 @@
+.addBulletinContainer {
+    background-color: white;
+    width: calc(100% - 40px);
+    margin: 20px;
+    border-radius: 8px;
+    border: 1px #e4dfdf solid;
+  }
+  
+  .addBulletinForm input,
+  .addBulletinForm textarea {
+    border: none;
+    outline: none;
+    padding: 12px;
+  
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #8b8b8b;
+    width: calc(100% - 24px);
+  }
+  
+  .addBulletinForm input {
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+  }
+  
+  .addBulletinForm textarea {
+    resize: none;
+    height: calc(100vh - 200px);
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+    border-top: 1px #e4dfdf solid;
+  }
+  
+  .addBulletinButtons {
+    display: none;
+}
+
+.addBulletinButtons button {
+  margin: 0;
+  width: 100px;
+  padding: 10px;
+}
+
+  .addBulletinButtons2 {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin: 10px;
+    width: 250px;
+  }
+
+  .addBulletinButtons2 button {
+    width: 120px;
+    height: 40px;
+  }
+
+  .addBulletinButtons2 svg {
+    width: 25px;
+    height: 25px;
+    color: #979797;
+    margin-right: 20px;
+    margin-top: 10px;
+    cursor: pointer;
+  }
+  
+  @media screen and (min-width: 600px) {
+    .addBulletinContainer {
+      //retira da largura o sideBar
+      width: calc(100% - 150px - 40px);
+      margin-left: 150px + 20px;
+      position: relative;
+    }
+  
+    .addBulletinForm input {
+      margin-top: 10px;
+      width: calc(100% - 24px - 250px);
+    }
+
+    .addBulletinForm textarea {
+      height: calc(100vh - 250px);
+    }
+  
+    .addBulletinButtons {
+      position: absolute;
+      top: 0;
+      right: 5px;
+      height: 50px;
+  
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      width: 250px;
+    }
+  
+    .addBulletinButtons button {
+      width: 200px;
+      height: 40px;
+    }
+  
+    .addBulletinButtons svg {
+      width: 25px;
+      height: 25px;
+      color: #979797;
+      margin-right: 20px;
+      cursor: pointer;
+    }
+  }
+  

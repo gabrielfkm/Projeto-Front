@@ -1,0 +1,127 @@
+.container {
+  display: flex;
+  gap: 8px;
+  margin: 0 auto;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  width: max-content;
+
+  --ColorPrimary: black;
+  --HoverButton: rgb(164, 161, 161, 0.2);
+  --red: #038484;
+}
+
+.container p {
+  height: 100%;
+  margin-left: 10px;
+  margin-right: 10px;
+  font-size: 16px;
+  font-family: 600;
+  color: var(--ColorPrimary);
+}
+
+.pageButton {
+  padding: 20px;
+  border: none;
+  background-color: transparent;
+  border-radius: 8px;
+  cursor: pointer;
+
+  font-size: 16px;
+  font-family: 600;
+  color: var(--ColorPrimary);
+  outline: none;
+}
+
+.pageButton:hover {
+  background-color: var(--HoverButton);
+}
+
+.activePage {
+  padding: 20px;
+  border-radius: 8px;
+  border: none;
+  background-color: var(--red);
+  color: white;
+  cursor: default;
+}
+
+.navigationButton {
+  padding: 20px;
+  border: none;
+  background-color: transparent;
+  border-radius: 8px;
+  cursor: pointer;
+
+  font-size: 16px;
+  font-family: 600;
+  color: var(--ColorPrimary);
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navigationButton:hover {
+  color: var(--red);
+}
+
+.navigationButton svg {
+  width: 15px;
+  height: 15px;
+  margin: 0 10px;
+}
+
+.invisible{
+  display: none;
+}
+
+@media screen and (max-width: 1000px){
+    .navigationButton{
+        display: none;
+    }
+}
+
+@media screen and (max-width: 600px){
+  .container{
+    margin-bottom: 120px !important;
+  }
+  .floatButton{
+    margin-bottom: 190px !important;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .container p {
+    font-size: 12px;
+    height: max-content;
+    margin: 10px;
+    margin-bottom: 0px;
+    margin-top: 5px;
+  }
+
+  .pageButton {
+    padding: 10px;
+    font-size: 12px;
+    cursor: initial;
+  }
+  .navigationButton{
+    cursor: initial;
+  }
+
+  .activePage {
+    padding: 10px;
+  }
+
+  .navigationButton {
+    padding: 10px;
+    padding-bottom: 30px;
+    font-size: 12px;
+  }
+}
+
+@media screen and (max-width: 300px){
+  .container{
+    gap: 0px;
+  }
+}

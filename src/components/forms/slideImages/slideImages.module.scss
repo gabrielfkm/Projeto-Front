@@ -1,0 +1,109 @@
+.slideImagesContainer {
+  margin-top: 15px;
+  position: relative;
+}
+
+.images img {
+  height: 200px;
+  width: 100%;
+  object-fit: contain;
+  border-radius: 8px;
+
+  border: 1px #c8c2c2 solid;
+  background-color: #e4dfdf;
+}
+
+.addImage {
+  height: 200px;
+  width: 100%;
+  border-radius: 8px;
+  border: 1px #e4dfdf solid;
+  background-color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.remove {
+  padding: 5px;
+  color: #ff0000;
+  background-color: white;
+  border-radius: 4px;
+  position: absolute;
+  cursor: pointer;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  right: 10px;
+  top: 5px;
+}
+
+.remove svg {
+  width: 15px;
+  height: 15px;
+}
+
+.sets {
+  position: absolute;
+  top: 50%;
+  width: calc(100% - 40px);
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.sets svg {
+  width: 20px;
+  height: 20px;
+  color: white;
+  filter: drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.5));
+  cursor: pointer;
+}
+
+.navigation {
+  width: calc(100% - 40px);
+  padding: 0 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: absolute;
+  bottom: 20px;
+  color: white;
+}
+
+.navigation svg {
+  height: 10px;
+  width: 10px;
+  margin: 0 2px;
+  cursor: pointer;
+}
+
+.navigation .navigationActive {
+  height: 12px;
+  width: 12px;
+  cursor: initial;
+}
+
+.invalidInput {
+  margin: 0;
+  margin-top: 10px;
+  margin-left: 5px;
+  padding: 0;
+  color: red;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 12px;
+}
+
+.slideInvalid img{
+    border-color: red;
+}
+
+.slideInvalid .addImage{
+    border-color: red;
+}

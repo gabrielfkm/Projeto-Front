@@ -1,0 +1,38 @@
+.codeContainer {
+  display: flex;
+  align-items: center;
+  margin: 40px 0;
+}
+
+.codeContainer input {
+  border: none;
+  border-bottom: 2px #b5b2b2 solid;
+  background-color: transparent;
+  width: 20%;
+  outline: none;
+  margin: 0 5px;
+  color: #038484;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.codeContainer input:focus {
+  color: #038484;
+  border-bottom-color: #038484;
+}
+
+.codeContainer .validInput{
+    border-bottom-color: #038484;
+}
+
+.codeContainer .invalidInput{
+    border-bottom-color: red;
+    color: red;
+}
+
+.codeContainer .invalidInput:focus{
+    border-bottom-color: red;
+    color: red;
+}

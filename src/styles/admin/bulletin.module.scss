@@ -1,0 +1,196 @@
+.bulletinContainer{
+  width: 100%;
+  //retira da altura o bottomBar
+  min-height: calc(100vh - 100px);
+}
+
+.listBulletins{
+  width: calc(100% - 40px);
+  min-height: calc(100vh - 270px);
+  margin: 20px;
+}
+
+.noHasCall {
+  width: 100%;
+  //retira da altura o bottomBar
+  min-height: calc(100vh - 100px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #8b8b8b;
+  font-size: 14px;
+  font-weight: 400;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.noHasCall svg {
+  height: 80px;
+  width: 80px;
+}
+
+.noHasbutton {
+  width: calc(100vw - 40px);
+  padding: 0 20px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.searchAndFilter{
+  display: block;
+}
+
+.searchAndFilter .margin{
+  margin: 0;
+}
+
+.selectContainer {
+  position: relative;
+  width: 100%;
+}
+
+/* Select do mês */
+.selectButton {
+  align-items: center;
+  border: 1px white solid;
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 12px;
+  font-size: 14px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 400;
+  color: #7a7a7a;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+  z-index: 5;
+}
+
+.selectButton p{
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.selectOptions {
+  border: 1px #e4dfdf solid;
+  background-color: white;
+  border-radius: 8px;
+  margin-top: 5px;
+  color: #a6a2a2;
+  position: absolute;
+  width: calc(100% - 1px);
+  max-height: 200px;
+  overflow: auto;
+  box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.1);
+  z-index: 6;
+}
+
+.selectClosed {
+  display: none;
+}
+
+.selectOption {
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.selectOption:hover {
+  background-color: #038484;
+  color: white;
+}
+
+.disable {
+  cursor: auto;
+  color: #a6a2a2a7;
+}
+
+.disable:hover {
+  background-color: white;
+  color: #a6a2a2a7;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+.optionEnd {
+  border-bottom-left-radius: 8px;
+  border-bottom-right-radius: 8px;
+}
+
+
+.selectInvalid .selectButton{
+  color: red;
+  border-color: red;
+}
+
+.invalidSelect{
+  margin: 0;
+  margin-top: 10px;
+  margin-left: 5px;
+  padding: 0;
+  color: red;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 12px;
+}
+
+.selectContainer svg{
+  height: 16px !important;
+  width: 16px !important;
+}
+
+
+.filterNoHasResult{
+  width: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #807A7A;
+  
+  text-align: center;
+  margin-top: 100px;
+}
+
+
+@media screen and (min-width: 600px) {
+  .listBulletins{
+    min-height: calc(100vh - 300px);
+  }
+  
+  .bulletinContainer{
+    //retira da altura o navBar
+    min-height: calc(100vh - 125px);
+    //retira da largura o sideBar
+    width: calc(100% - 150px);
+    margin-left: 150px;
+  }
+
+  .noHasCall {
+    //retira da altura o navBar
+    min-height: calc(100vh - 125px);
+    //retira da largura o sideBar
+    width: calc(100%);
+  }
+
+  .noHasbutton {
+    width: 300px;
+    padding: 0;
+  }
+
+  .searchAndFilter {
+    display: flex;
+  }
+  
+  .searchAndFilter .margin {
+    margin: 0 5px;
+  }
+
+  .selectContainer svg{
+    height: 20px;
+    width: 20px;
+  }
+}

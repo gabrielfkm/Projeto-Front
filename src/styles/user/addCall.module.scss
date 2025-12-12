@@ -1,0 +1,45 @@
+.AddCallContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.addCallForm {
+  width: calc(100% - 40px);
+  background-color: transparent;
+  padding: 10px 20px;
+  height: min-content;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: 16px;
+  z-index: 1;
+}
+
+.addCallFormSelects {
+  display: flex;
+}
+
+.separated {
+  width: 20px;
+}
+
+.addFile {
+  display: none;
+}
+
+@media screen and (min-width: 600px) {
+  .AddCallContainer {
+    min-height: 100vh;
+    width: 100%;
+  }
+
+  .addCallForm {
+    background-color: white;
+    width: 400px;
+    padding: 30px 40px;
+    margin: 20px 0;
+    box-shadow: none;
+  }
+}
